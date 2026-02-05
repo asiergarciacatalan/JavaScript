@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let lista=[];
+        let numero;
+        let pares=0;
+        let impares=0;
+        let i=0;
+        do{
+            numero=parseInt(prompt("dame un numero"))
+            if(numero !=0 && !isNaN(numero)){
+                lista[i]=numero;
+                i++;
+            }
+           
+           
+        } 
+       
+
+        while(numero !=0 && !isNaN(numero) )
+        document.writeln(lista)
+
+        for(j=0 ;j< lista.length;j++){
+            if(lista[j]%2==0){
+                pares++
+            }
+            else{
+                impares++
+            }
+    
+    
+        }
+
+       
+       
+        document.writeln ("numero de numeros pares es:"+ pares)
+        
+        document.writeln("numero de numeros impares es:"+ impares)
+
+        
+
+    </script>
+</body>
+</html>
